@@ -1,0 +1,13 @@
+GenericEntity {
+ ID "6A42608163A36EC2"
+ components {
+  MeshObject "{6A42608079F65FCF}" {
+   Object "{30713B9F593E1AB6}Assets/Plane/Plane Tall.xob"
+  }
+  RigidBody "{6A42608E4A985CA0}" {
+   ModelGeometry 1
+   Static 1
+  }
+ }
+ coords -485.393 76.483 69.03
+}

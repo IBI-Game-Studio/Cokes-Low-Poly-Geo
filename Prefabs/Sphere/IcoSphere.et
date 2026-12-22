@@ -1,0 +1,13 @@
+GenericEntity {
+ ID "6A4260817F110E88"
+ components {
+  MeshObject "{6A426081947B6580}" {
+   Object "{0AB2E978484EB373}Assets/Sphere/IcoSphere.xob"
+  }
+  RigidBody "{6A42608E51A12BA5}" {
+   ModelGeometry 1
+   Static 1
+  }
+ }
+ coords -466.621 76.877 81.752
+}

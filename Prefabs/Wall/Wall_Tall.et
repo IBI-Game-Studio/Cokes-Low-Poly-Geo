@@ -1,0 +1,14 @@
+GenericEntity {
+ ID "6A42608E8DAC97DF"
+ components {
+  MeshObject "{6A42608198DFFCDB}" {
+   Object "{89F439598A7881FB}Assets/Wall/Wall Tall.xob"
+  }
+  RigidBody "{6A42608E6ADB8C61}" {
+   ModelGeometry 1
+   Static 1
+  }
+ }
+ coords -466.912 80.341 89.527
+ angles 0 -90 0
+}

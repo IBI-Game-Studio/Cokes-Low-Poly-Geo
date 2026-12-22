@@ -1,0 +1,13 @@
+GenericEntity {
+ ID "6A42608145A2E8AE"
+ components {
+  MeshObject "{6A42608059A22A1F}" {
+   Object "{A0BFD435DB30B3A0}Assets/Cylinder/Cylinder Tall.xob"
+  }
+  RigidBody "{6A42608E7D16A2CB}" {
+   ModelGeometry 1
+   Static 1
+  }
+ }
+ coords -454.275 80.415 81.425
+}

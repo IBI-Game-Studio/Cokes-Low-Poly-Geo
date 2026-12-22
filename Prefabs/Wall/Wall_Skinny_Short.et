@@ -1,0 +1,14 @@
+GenericEntity {
+ ID "6A42608E9494AD70"
+ components {
+  MeshObject "{6A426081AF1BBDE6}" {
+   Object "{844336F8E83F6DA8}Assets/Wall/Wall Skinny Short.xob"
+  }
+  RigidBody "{6A42608E722A06A2}" {
+   ModelGeometry 1
+   Static 1
+  }
+ }
+ coords -462.904 78.415 89.613
+ angles 0 -90 0
+}

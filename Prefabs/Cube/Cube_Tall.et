@@ -1,0 +1,13 @@
+GenericEntity {
+ ID "6A42608116E3AFEB"
+ components {
+  MeshObject "{6A42608048B66816}" {
+   Object "{7F71CD0B2F206CBC}Assets/Cube/Cube Tall.xob"
+  }
+  RigidBody "{6A42608E617DF0AC}" {
+   ModelGeometry 1
+   Static 1
+  }
+ }
+ coords -483.873 78.367 82.919
+}
