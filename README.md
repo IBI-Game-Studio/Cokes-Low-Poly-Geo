@@ -6,6 +6,8 @@ Drop-in blockout primitives for Arma Reforger / Enfusion Workbench. Cone, Cube, 
 
 **License:** MIT — free to use, modify, and ship. Credit optional.
 
+**Origins:** every shape's origin is centered at its base, so it sits on the ground where you place it. If you placed shapes from the first release, updating raises them by up to half their height, so re-snap them to the ground.
+
 ## Install
 Copy the **`Assets`** and **`Prefabs`** folders from this repo into your own addon folder:
 
