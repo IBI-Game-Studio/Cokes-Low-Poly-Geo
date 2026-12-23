@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "6EE46AB1511AB470"
+ components {
+  MeshObject "{95313F731BA30CF0}" {
+   Object "{464B460DA3439BA7}Assets/HitFX_Concrete/Floor/Floor_35x5_HitFX_Concrete.xob"
+  }
+  RigidBody "{F6540E44EED43062}" {
+   ModelGeometry 1
+   Static 1
+  }
+ }
+}

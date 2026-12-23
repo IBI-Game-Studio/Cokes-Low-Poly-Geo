@@ -1,0 +1,52 @@
+MetaFileClass {
+ Name "{1A1BEB9CBF103579}Assets/HitFX_Concrete/Cylinder/Cylinder 2_HitFX_Concrete.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MaterialAssigns {
+    MaterialAssignClass "{9003371FAE8FFB09}" {
+     SourceMaterial "DefaultGeneratedMaterial"
+     AssignedMaterial "{268E389C80E3AD53}Assets/Structures/Houses/Prefabricated/ApartmentBuilding_2I02/Data/ApartmentBuilding_2I02_EXT_Concrete.emat"
+    }
+   }
+   MeshParams {
+    MeshParam "Cylinder 2" {
+    }
+   }
+   GeometryParams {
+    GeometryParam "UCL_Cylinder 2" {
+     LayerPreset "BuildingFireView"
+     SurfaceProperties {
+      "{1A05231C3FD1627A}Common/Materials/Game/concrete.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{D58C798563F72B55}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.17 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{4E4EA23B4295AE62}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{FFF00A8CBBE2F775}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{EE4F13805DD6002F}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{D8709D00C61F5A7A}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{EFA3B159206A05A9}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "103857999361BD0F"
+ components {
+  MeshObject "{3C91AF09B5A891CE}" {
+   Object "{1A1BEB9CBF103579}Assets/HitFX_Concrete/Cylinder/Cylinder 2_HitFX_Concrete.xob"
+  }
+  RigidBody "{9454BEEE33B12304}" {
+   ModelGeometry 1
+   Static 1
+  }
+ }
+}

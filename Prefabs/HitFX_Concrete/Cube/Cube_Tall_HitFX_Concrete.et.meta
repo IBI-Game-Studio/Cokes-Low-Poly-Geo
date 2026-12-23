@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{1A350D6B3CCF0B9B}Prefabs/HitFX_Concrete/Cube/Cube_Tall_HitFX_Concrete.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

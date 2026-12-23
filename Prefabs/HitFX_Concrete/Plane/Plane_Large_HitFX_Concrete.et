@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "3B0D0E319B23E689"
+ components {
+  MeshObject "{8CA60DD2056C6FDE}" {
+   Object "{0DF31B2DAC535002}Assets/HitFX_Concrete/Plane/Plane Large_HitFX_Concrete.xob"
+  }
+  RigidBody "{61A0529737F2668D}" {
+   ModelGeometry 1
+   Static 1
+  }
+ }
+}

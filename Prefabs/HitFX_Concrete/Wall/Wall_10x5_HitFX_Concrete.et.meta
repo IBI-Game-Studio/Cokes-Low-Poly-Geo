@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{59B11AA58EEEA0D0}Prefabs/HitFX_Concrete/Wall/Wall_10x5_HitFX_Concrete.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

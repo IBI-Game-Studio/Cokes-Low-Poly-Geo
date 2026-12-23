@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "70735E039A143E8C"
+ components {
+  MeshObject "{1A8BD2EAAAD2D878}" {
+   Object "{C549E13FF722583E}Assets/HitFX_Concrete/Wall/Wall Skinny Short_HitFX_Concrete.xob"
+  }
+  RigidBody "{CC451F360B4993A6}" {
+   ModelGeometry 1
+   Static 1
+  }
+ }
+}

@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "A6028C9D5087AFDC"
+ components {
+  MeshObject "{53527F82A83792BD}" {
+   Object "{31F370861A0E74EF}Assets/Floor/Floor_10x10.xob"
+  }
+  RigidBody "{6D8362A96FDB7429}" {
+   ModelGeometry 1
+   Static 1
+  }
+ }
+}
