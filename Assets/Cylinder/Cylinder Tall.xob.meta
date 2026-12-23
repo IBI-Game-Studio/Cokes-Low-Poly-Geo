@@ -16,7 +16,7 @@ MetaFileClass {
     GeometryParam "UCX_Cylinder Tall" {
      LayerPreset "BuildingFireView"
      SurfaceProperties {
-      "{536BF67B2052B869}material/metal.gamemat"
+      ""
      }
      Mass 0
      Margin 0

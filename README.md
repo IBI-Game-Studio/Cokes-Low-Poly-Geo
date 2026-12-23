@@ -11,7 +11,7 @@ Drop-in blockout primitives for Arma Reforger / Enfusion Workbench. Cone, Cube, 
 ## Two sets of prefabs
 | Folder | Hit effects |
 |---|---|
-| `Prefabs/Cone`, `Cube`, `Cylinder`, `Floor`, `Plane`, `Sphere`, `Wall` | **None.** The collider's surface material is left unset on purpose, so you can assign your own. Workbench logs a missing `metal.gamemat` for these. That is expected. |
+| `Prefabs/Cone`, `Cube`, `Cylinder`, `Floor`, `Plane`, `Sphere`, `Wall` | **None.** The collider's surface material is left unset on purpose, so you can assign your own. |
 | `Prefabs/HitFX_Concrete/...` | **Concrete** impacts by default. Same shapes, names end in `_HitFX_Concrete`. |
 
 ## Wall and floor sizes

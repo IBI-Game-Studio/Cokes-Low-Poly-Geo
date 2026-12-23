@@ -16,7 +16,7 @@ MetaFileClass {
     GeometryParam UBX_Floor_50x20 {
      LayerPreset "Building"
      SurfaceProperties {
-      "{536BF67B2052B869}material/metal.gamemat"
+      ""
      }
      Mass 0
      Margin 0
