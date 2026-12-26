@@ -19,6 +19,41 @@ Drop-in blockout primitives for Arma Reforger / Enfusion Workbench. Cone, Cube, 
 
 ![Wall and floor sizes](sizes.png)
 
+## Which folder do I use?
+
+| Folder | For |
+|---|---|
+| `Assets/` and `Prefabs/` | Arma Reforger. Drag and drop into Workbench. |
+| `SubstancePainter/` | Painting masks in Substance Painter. Same 64 shapes, mask UV map only. |
+| `MaskStarterPack/` | Ready-made masks for all 64 shapes to paint over or use as they are. |
+
+## UV maps
+Every shape has two:
+
+| UV map | Use it for |
+|---|---|
+| 1st (`UVMap`) | Tiling textures. The boxes, cylinders and cone are all the same size: one repeat per 8 m. Each face starts at its own corner, so only faces longer than 8 m repeat. |
+| 2nd (`UVMask`) | Masks and unique bakes. Everything sits inside 0-1 with no overlaps. The sides are joined in one upright strip, so dirt and fade masks line up around the corners. In the material, set the mask's UV source to `UV set 2`. |
+
+**Collision fix:** in earlier versions the Cone, Cylinder Tall, Cylinder Skinny Tall, Plane Tall, Plane Large and IcoSphere were fully or partly missing collision. They are solid now.
+
+If you textured shapes from an earlier version, check them after updating: the first map changed, so the texture size changes on most of the original shapes.
+
+**Substance Painter** only reads the first UV map, so paint masks on the copies in `SubstancePainter/`. They have only the mask map. Use the exported mask on the normal models with `UV set 2`. Don't copy that folder into your addon.
+
+## Mask starter pack
+![Starter masks in Arma](MaskStarterPack/previews/3_starter_masks_in_arma.png)
+
+`MaskStarterPack/` has 2048 x 2048 PNG masks for every shape, made for the `MatPBRMulti` material:
+
+| Folder | Channels |
+|---|---|
+| `1_GlobalMask_clean` | Blue = big faces, green = thin edges |
+| `2_GlobalMask_with_damage` | Same, plus red = random damage |
+| `3_VFX_dirt_moss` | Red = dirt, green = moss (Arma's "Mud" slot) |
+
+Import them as linear, not sRGB, and set `UVSrcGlobalMaps` to `UV set 2`. The full material from the picture is in `MaskStarterPack/README.txt`.
+
 ## Install
 Copy the **`Assets`** and **`Prefabs`** folders from this repo into your own addon folder:
 
